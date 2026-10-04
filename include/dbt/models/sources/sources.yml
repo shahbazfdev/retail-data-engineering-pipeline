@@ -1,0 +1,9 @@
+# sources.yml
+version: 2
+
+sources:
+  - name: retail
+    database: "{{ env_var('GCP_PROJECT_ID', 'aiflow-online-retail') }}"
+    tables:
+      - name: raw_invoices
+      - name: country

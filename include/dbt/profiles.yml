@@ -1,0 +1,14 @@
+# profiles.yml
+
+retail:
+ target: dev
+ outputs:
+  dev:
+    type: bigquery
+    method: service-account
+    keyfile: "{{ env_var('GCP_KEYFILE_PATH', '/usr/local/airflow/include/gcp/service_account.json') }}"
+    project: "{{ env_var('GCP_PROJECT_ID', 'aiflow-online-retail') }}"
+    dataset: "{{ env_var('BQ_DATASET', 'retail') }}"
+    threads: 1
+    timeout_seconds: 300
+    location: "{{ env_var('GCP_LOCATION', 'US') }}"
