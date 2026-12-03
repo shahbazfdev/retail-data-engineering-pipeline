@@ -285,3 +285,10 @@ docker compose down -v
 
 Developed with modern data engineering standards by **[Shahbaz Fareed](https://github.com/shahbazfdev)**.  
 Released under the MIT License.
+
+---
+
+## Portfolio & Technical Write-Up
+
+- **Project Overview:** [Retail Data Lakehouse Analytics Pipeline](https://shahbazfdev.github.io/projects/retail-data-lakehouse-analytics-pipeline/)
+- **Architecture Deep Dive:** [End-to-End Retail Data Lakehouse: Apache Airflow, BigQuery, dbt Core, Cosmos & Soda Core](https://shahbazfdev.github.io/blog/retail-data-lakehouse-airflow-dbt-soda-bigquery/)
